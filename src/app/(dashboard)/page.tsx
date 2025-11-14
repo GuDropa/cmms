@@ -4,31 +4,31 @@ import { ChartOverallHealth } from "./components/chart-health";
 import { CardKpi } from "./components/card-kpi";
 import { TableWorkOrders } from "./components/table-work-orders";
 
-export const Dashboard = () => {
+export default function DashboardPage() {
   const kpis: IKPI[] = [
     {
-      title: "Total Assets in Operation",
+      title: "Online Assets",
       description: "Total assets in operation",
       value: 23,
       percentage: false,
     },
     {
-      title: "Resolved Work Orders",
-      description: "Work orders resolved",
+      title: "Pending Work Orders",
+      description: "Work orders that need to be completed",
       value: 12,
       percentage: false,
     },
     {
-      title: "Pending Work Orders",
-      description: "Work orders pending",
+      title: "Critical Alerts",
+      description: "Alerts that require immediate attention",
       value: 11,
       percentage: false,
     },
     {
-      title: "Total Work Orders",
-      description: "Total work orders",
+      title: "General Efficiency",
+      description: "Efficiency of the company",
       value: 23,
-      percentage: false,
+      percentage: true,
     },
   ];
 
@@ -50,7 +50,7 @@ export const Dashboard = () => {
       </div>
     </div>
   );
-};
+}
 
 const CardWorkOrdersTableCard = () => {
   return (
@@ -77,3 +77,4 @@ const CardOverallHealthChart = () => {
     </Card>
   );
 };
+

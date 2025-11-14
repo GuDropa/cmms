@@ -35,7 +35,7 @@ export function Sidenav() {
   return (
     <Sidebar collapsible="icon">
       <SidebarHeader>
-        <SidebarGroupLabel className="text-2xl font-bold">
+        <SidebarGroupLabel className="text-2xl font-bold text-black">
           Mini Tractian
         </SidebarGroupLabel>
       </SidebarHeader>

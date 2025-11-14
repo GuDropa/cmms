@@ -35,7 +35,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} antialiased`}
       >
         <SidebarProvider>
-          <Sidenav />
+          {!false && <Sidenav />}
           <SidebarTrigger
             className="cursor-pointer z-50 w-10 h-10"
             size="icon-lg"
